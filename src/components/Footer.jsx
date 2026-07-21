@@ -136,7 +136,7 @@ export default function Footer() {
           </Grid>
 
           {/* Newsletter Subscribe */}
-          <Grid item xs={12} sm={4} md={3}>
+          {/* <Grid item xs={12} sm={4} md={3}>
             <Typography variant="subtitle1" sx={{ color: '#f8fafc', fontWeight: 700, mb: 2.5, fontFamily: 'Outfit' }}>
               Newsletter
             </Typography>
@@ -181,7 +181,7 @@ export default function Footer() {
                 </Button>
               </Stack>
             </Box>
-          </Grid>
+          </Grid> */}
         </Grid>
 
         <Divider sx={{ my: 5, borderColor: '#1e293b' }} />

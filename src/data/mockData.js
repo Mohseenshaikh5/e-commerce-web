@@ -388,5 +388,43 @@ export const mockProducts = [
     reviews: [
       { id: 1, author: 'Lily P.', rating: 5, comment: 'Wireless charger works great with my iPhone. The warm light settings are perfect for night reading.', date: '2026-06-08' }
     ]
+  },
+      {
+    id: 11,
+    name: '1GlowSmart Ambient Desk Lamp ggggg',
+    category: 'books',
+    price: 79.99,
+    rating: 4.6,
+    reviewsCount: 92,
+    image: 'https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=600&q=80',
+    images: [
+      'https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=600&q=80',
+      'https://images.unsplash.com/photo-1534224039826-c7a0dea0e66a?auto=format&fit=crop&w=600&q=80'
+    ],
+    description: 'Set the mood for focus or relaxation. The GlowSmart is a minimalist LED task light that projects soft, flicker-free light. Connects via Wi-Fi to synchronize with Apple HomeKit, Google Home, or Amazon Alexa. Supports 16 million colors and adjustable color temperatures.',
+    features: [
+      'Infinite color presets & 16 million RGB options',
+      'Wi-Fi app-controlled and voice assistant compatible',
+      'Stepless dimming and color temperature controls (2200K - 6500K)',
+      'Integrated Qi Wireless charging base (15W fast charge)',
+      'Circadian rhythm schedule simulator for natural sleep wakeups'
+    ],
+    colors: [
+      { name: 'Minimalist White', hex: '#f8fafc' },
+      { name: 'Brushed Brass', hex: '#b45309' }
+    ],
+    sizes: [],
+    inStock: false,
+    isFeatured: false,
+    specs: {
+      'Light Output': '800 lumens',
+      'Power Consumption': '12W max (excluding charger)',
+      'Wireless Charger': 'Qi Standard 15W Max',
+      'Connection': 'Wi-Fi 2.4GHz / Bluetooth 4.2',
+      'LED Lifespan': '50,000 hours'
+    },
+    reviews: [
+      { id: 1, author: 'Lily P.', rating: 5, comment: 'Wireless charger works great with my iPhone. The warm light settings are perfect for night reading.', date: '2026-06-08' }
+    ]
   }
 ];

@@ -70,7 +70,10 @@ export default function Products() {
     { id: 'electronics', name: 'Electronics' },
     { id: 'fashion', name: 'Fashion' },
     { id: 'accessories', name: 'Accessories' },
-    { id: 'home-office', name: 'Home & Office' }
+    { id: 'home-office', name: 'Home & Office' },
+    { id: 'books', name: 'Home & Books' }
+
+
   ];
 
   // Filtering products logic
